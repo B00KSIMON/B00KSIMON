@@ -1,16 +1,14 @@
-## Hi there 👋
+<p align="center">$\textcolor{#3BE5C7}{\textsf{aun no lo termino jaja wip}}$
 
-<!--
-**B00KSIMON/B00KSIMON** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+</p>
+  
+<p align="center"><a href="https://hits.sh/github.com/simonhenrikssoncummsock/hits/"><img alt="Hits" src="https://hits.sh/github.com/simonhenrikssoncummsock.svg?style=plastic&label=BOOK&extraCount=1935&color=37efb3&labelColor=141539"/></a>
+  
+</p>
 
-Here are some ideas to get you started:
+<p align="center">$\textcolor{#A2F4BD}{\textsf{I've always felt alone. My whole life. for as long as I can remember.}}$ $\textcolor{#3BE5C7}{\textsf{ I don't know if I like it or if I'm used to it, but I know this;}}$ $\textcolor{#0A884A}{\textsf{being lonely does things to you. Feeling shit and bitter and angry all the time just...}}$ $\textcolor{#323763}{\textsf{eats away at you...}}$</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![](https://files.catbox.moe/3smdtf.png)
+
+
+[straw](https://dualwield.straw.page) , [unvale](https://unvale.io/nulliar?edit=true) , [yt](https://www.youtube.com/@nullphobic)</p>
